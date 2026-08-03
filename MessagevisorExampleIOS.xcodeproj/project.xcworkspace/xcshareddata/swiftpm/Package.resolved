@@ -1,0 +1,15 @@
+{
+  "originHash" : "48d9007e8a0993366ff427fc68d4c022750815739126c8b92cee70ae1b29a308",
+  "pins" : [
+    {
+      "identity" : "messagevisor-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/messagevisor/messagevisor-swift.git",
+      "state" : {
+        "revision" : "b2bcc1b1e8699230324f4452604e3c20253f4230",
+        "version" : "0.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}
